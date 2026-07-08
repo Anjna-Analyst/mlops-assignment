@@ -1,0 +1,44 @@
+2026-07-08 10:06:11,921 - INFO - ========== Job Started ==========
+2026-07-08 10:06:11,922 - INFO - Configuration loaded successfully
+2026-07-08 10:06:11,922 - INFO - Seed: 42
+2026-07-08 10:06:11,923 - INFO - Window: 5
+2026-07-08 10:06:11,923 - INFO - Version: v1
+2026-07-08 10:06:11,923 - INFO - Rows Loaded: 10000
+2026-07-08 10:06:11,923 - INFO - Rolling mean calculated successfully
+2026-07-08 10:06:11,923 - INFO - Signal generation completed
+2026-07-08 10:06:11,923 - INFO - Rows Processed: 10000
+2026-07-08 10:06:11,923 - INFO - Signal Rate: 0.4989
+2026-07-08 10:06:11,923 - INFO - Latency (ms): 0
+2026-07-08 10:06:11,923 - INFO - Job completed successfully
+2026-07-08 10:06:11,924 - INFO - ========== Job Finished ==========
+2026-07-08 10:06:12,419 - INFO - ========== Job Started ==========
+2026-07-08 10:06:12,419 - INFO - Config Loaded | Seed=42 Window=5 Version=v1
+2026-07-08 10:06:12,434 - ERROR - Job failed
+Traceback (most recent call last):
+  File "/content/run.py", line 68, in <module>
+    df = df.iloc[:, 0].str.split(",", expand=True)
+         ~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/pandas/core/indexing.py", line 1184, in __getitem__
+    return self._getitem_tuple(key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/pandas/core/indexing.py", line 1690, in _getitem_tuple
+    tup = self._validate_tuple_indexer(tup)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/pandas/core/indexing.py", line 962, in _validate_tuple_indexer
+    key = self._validate_key_length(key)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/pandas/core/indexing.py", line 1001, in _validate_key_length
+    raise IndexingError("Too many indexers")
+pandas.errors.IndexingError: Too many indexers
+2026-07-08 10:09:55,307 - INFO - ========== Job Started ==========
+2026-07-08 10:09:55,308 - INFO - Config Loaded | Seed=42 Window=5 Version=v1
+2026-07-08 10:09:55,378 - INFO - Rows Loaded : 10000
+2026-07-08 10:09:55,379 - INFO - Calculating rolling mean...
+2026-07-08 10:09:55,380 - INFO - Generating trading signal...
+2026-07-08 10:09:55,381 - INFO - Rolling mean calculated successfully
+2026-07-08 10:09:55,381 - INFO - Signal generation completed
+2026-07-08 10:09:55,381 - INFO - Rows Processed : 10000
+2026-07-08 10:09:55,381 - INFO - Signal Rate : 0.4989
+2026-07-08 10:09:55,381 - INFO - Latency (ms) : 73
+2026-07-08 10:09:55,381 - INFO - Job completed successfully
+2026-07-08 10:09:55,381 - INFO - ========== Job Finished ==========
